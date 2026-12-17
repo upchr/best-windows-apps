@@ -112,6 +112,7 @@ Windows 总是被人吐槽设计平庸、系统臃肿、品味低下，但 Windo
 |[33台词][129]|通过台词快速找到影片素材|付费|[介绍][130]|
 |[HandBrake][131]|全能的视频转码工具|免费 + 开源|[介绍][132]|
 
+|[猫窝 Meow](https://github.com/upchr/meow)|开源跨端影视客户端，Windows 端同源同步手机/电视/NAS 进度，支持弹幕、直播与投屏|免费 + 开源|[GitHub](https://github.com/upchr/meow)|
 [*返回目录*][133]
 
 
